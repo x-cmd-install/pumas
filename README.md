@@ -32,7 +32,7 @@ Total: **9,613** lines of code across **50** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.5.0` (2026-04-14)
-- **Last commit**: 2026-11-16
+- **Last commit**: 2026-12-02
 - **Assets in release**: 1
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **9,613** lines of code across **50** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 27 · **Merged PRs**: 98 · **Open PRs**: 0 · **Closed issues**: 20 · **Open issues**: 2 · **Commits**: 342
+- **Releases**: 27 · **Merged PRs**: 100 · **Open PRs**: 0 · **Closed issues**: 20 · **Open issues**: 2 · **Commits**: 344
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 2 | 0 | 0 | 0 | 2 |
-| last60d | 2026-10-02 | 0 | 6 | 0 | 0 | 0 | 6 |
-| 90d | 2026-09-02 | 0 | 11 | 0 | 0 | 0 | 15 |
-| last180d | 2026-06-04 | 0 | 36 | 0 | 1 | 0 | 55 |
-| 360d | 2025-12-06 | 5 | 75 | 0 | 8 | 2 | 141 |
-| last720d | 2024-12-11 | 8 | 79 | 0 | 12 | 2 | 215 |
+| 30d | 2026-11-02 | 0 | 4 | 0 | 0 | 0 | 4 |
+| last60d | 2026-10-03 | 0 | 8 | 0 | 0 | 0 | 8 |
+| 90d | 2026-09-03 | 0 | 13 | 0 | 0 | 0 | 17 |
+| last180d | 2026-06-05 | 0 | 36 | 0 | 1 | 0 | 57 |
+| 360d | 2025-12-07 | 5 | 77 | 0 | 8 | 2 | 143 |
+| last720d | 2024-12-12 | 8 | 81 | 0 | 12 | 2 | 217 |
 
 ## Release assets
 
@@ -69,4 +69,4 @@ Install metadata for pumas lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T19:34:32Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T23:37:41Z._
