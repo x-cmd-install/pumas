@@ -31,34 +31,35 @@ x install pumas
 
 ## 发布
 
-- **最新版本**: `v0.5.0` (2026-04-14)
-- **最近提交**: 2026-12-02
-- **Release 含资产**: 1 个
+- **最新版本**: `v0.6.0` (2026-12-06)
+- **最近提交**: 2026-12-06
+- **Release 含资产**: 2 个
 
 ## 流行度
 
-- **Star**: 222 · **Fork**: 12 · **开放 issue**: 22 · **贡献者**: 3
+- **Star**: 223 · **Fork**: 12 · **开放 issue**: 22 · **贡献者**: 3
 
 ## 累计统计
 
-- **发布数**: 27 · **已合并 PR**: 100 · **开放 PR**: 0 · **已关闭 issue**: 20 · **开放 issue**: 2 · **提交数**: 344
+- **发布数**: 28 · **已合并 PR**: 100 · **开放 PR**: 0 · **已关闭 issue**: 20 · **开放 issue**: 2 · **提交数**: 345
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 4 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 0 | 7 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-07 | 0 | 12 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-09 | 0 | 36 | 0 | 1 | 0 | 0 |
-| 360d | 2025-12-11 | 5 | 77 | 0 | 8 | 2 | 0 |
-| last720d | 2024-12-16 | 8 | 81 | 0 | 12 | 2 | 217 |
+| 30d | 2026-11-08 | 1 | 4 | 0 | 0 | 0 | 5 |
+| last60d | 2026-10-09 | 1 | 7 | 0 | 0 | 0 | 9 |
+| 90d | 2026-09-09 | 1 | 12 | 0 | 0 | 0 | 18 |
+| last180d | 2026-06-11 | 1 | 36 | 0 | 0 | 0 | 55 |
+| 360d | 2025-12-13 | 6 | 77 | 0 | 8 | 2 | 131 |
+| last720d | 2024-12-18 | 9 | 81 | 0 | 12 | 2 | 218 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [pumas-aarch64-apple-darwin.zip](https://github.com/graelo/pumas/releases/download/v0.5.0/pumas-aarch64-apple-darwin.zip) | 599.3 KiB | `native/darwin/arm64` |
+| [pumas-aarch64-apple-darwin](https://github.com/graelo/pumas/releases/download/v0.6.0/pumas-aarch64-apple-darwin) | 2.3 MiB | `native/darwin/arm64` |
+| [pumas-v0.6.0-aarch64-apple-darwin.tar.xz](https://github.com/graelo/pumas/releases/download/v0.6.0/pumas-v0.6.0-aarch64-apple-darwin.tar.xz) | 747.4 KiB | `native/darwin/arm64` |
 
 ## 改进这些数据
 
@@ -69,4 +70,4 @@ pumas 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T08:59:04Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T11:59:23Z._
