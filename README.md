@@ -31,8 +31,8 @@ Total: **9,613** lines of code across **50** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.6.0` (2026-12-06)
-- **Last commit**: 2026-12-06
+- **Latest**: `v0.6.1` (2026-12-11)
+- **Last commit**: 2026-12-10
 - **Assets in release**: 2
 
 ## Popularity
@@ -41,25 +41,25 @@ Total: **9,613** lines of code across **50** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 28 · **Merged PRs**: 100 · **Open PRs**: 0 · **Closed issues**: 20 · **Open issues**: 2 · **Commits**: 345
+- **Releases**: 29 · **Merged PRs**: 101 · **Open PRs**: 0 · **Closed issues**: 20 · **Open issues**: 2 · **Commits**: 348
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 1 | 4 | 0 | 0 | 0 | 5 |
-| last60d | 2026-10-11 | 1 | 7 | 0 | 0 | 0 | 9 |
-| 90d | 2026-09-11 | 1 | 12 | 0 | 0 | 0 | 18 |
-| last180d | 2026-06-13 | 1 | 35 | 0 | 0 | 0 | 55 |
-| 360d | 2025-12-15 | 6 | 77 | 0 | 8 | 2 | 131 |
-| last720d | 2024-12-20 | 9 | 81 | 0 | 12 | 2 | 218 |
+| 30d | 2026-11-11 | 2 | 5 | 0 | 0 | 0 | 7 |
+| last60d | 2026-10-12 | 2 | 8 | 0 | 0 | 0 | 11 |
+| 90d | 2026-09-12 | 2 | 13 | 0 | 0 | 0 | 20 |
+| last180d | 2026-06-14 | 2 | 35 | 0 | 0 | 0 | 57 |
+| 360d | 2025-12-16 | 7 | 75 | 0 | 4 | 2 | 133 |
+| last720d | 2024-12-21 | 10 | 82 | 0 | 12 | 2 | 221 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [pumas-aarch64-apple-darwin](https://github.com/graelo/pumas/releases/download/v0.6.0/pumas-aarch64-apple-darwin) | 2.3 MiB | `native/darwin/arm64` |
-| [pumas-v0.6.0-aarch64-apple-darwin.tar.xz](https://github.com/graelo/pumas/releases/download/v0.6.0/pumas-v0.6.0-aarch64-apple-darwin.tar.xz) | 747.4 KiB | `native/darwin/arm64` |
+| [pumas-aarch64-apple-darwin](https://github.com/graelo/pumas/releases/download/v0.6.1/pumas-aarch64-apple-darwin) | 2.3 MiB | `native/darwin/arm64` |
+| [pumas-v0.6.1-aarch64-apple-darwin.tar.xz](https://github.com/graelo/pumas/releases/download/v0.6.1/pumas-v0.6.1-aarch64-apple-darwin.tar.xz) | 747.1 KiB | `native/darwin/arm64` |
 
 ## Improve this data
 
@@ -70,4 +70,4 @@ Install metadata for pumas lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:50:57Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T16:59:42Z._
