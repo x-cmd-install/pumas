@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2409776,
       "digest": "sha256:04bc040eca7743dedb91823c8db66113b3f3fa067619965975466f06b5b6e905",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-11T08:19:27Z",
       "updated_at": "2026-12-11T08:19:27Z",
       "browser_download_url": "https://github.com/graelo/pumas/releases/download/v0.6.1/pumas-aarch64-apple-darwin"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 765012,
       "digest": "sha256:dddf9360f5b8b4d1600978a9203358ad55d1c7cc91e9bb04a60cd2ca5b1ed886",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-11T08:19:27Z",
       "updated_at": "2026-12-11T08:19:27Z",
       "browser_download_url": "https://github.com/graelo/pumas/releases/download/v0.6.1/pumas-v0.6.1-aarch64-apple-darwin.tar.xz"
