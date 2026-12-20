@@ -14,15 +14,15 @@ x install pumas
 
 ## Code insight
 
-Total: **9,613** lines of code across **50** files in the top 5 languages.
+Total: **11,528** lines of code across **56** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 3,982 | 170 | 576 | 40 |
+| Rust | 5,894 | 193 | 693 | 46 |
 | Xml | 3,895 | 1 | 0 | 3 |
 | Svg | 1,285 | 0 | 0 | 1 |
 | Json | 283 | 0 | 0 | 3 |
-| Toml | 89 | 133 | 27 | 3 |
+| Toml | 92 | 133 | 27 | 3 |
 
 ## Source
 
@@ -32,7 +32,7 @@ Total: **9,613** lines of code across **50** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.6.1` (2026-12-11)
-- **Last commit**: 2026-12-16
+- **Last commit**: 2026-12-19
 - **Assets in release**: 2
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **9,613** lines of code across **50** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 29 · **Merged PRs**: 103 · **Open PRs**: 0 · **Closed issues**: 20 · **Open issues**: 3 · **Commits**: 350
+- **Releases**: 29 · **Merged PRs**: 104 · **Open PRs**: 0 · **Closed issues**: 21 · **Open issues**: 2 · **Commits**: 356
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 2 | 5 | 0 | 0 | 1 | 7 |
-| last60d | 2026-10-20 | 2 | 9 | 0 | 0 | 1 | 12 |
-| 90d | 2026-09-20 | 2 | 13 | 0 | 0 | 1 | 22 |
-| last180d | 2026-06-22 | 2 | 37 | 0 | 0 | 1 | 59 |
-| 360d | 2025-12-24 | 5 | 77 | 0 | 3 | 2 | 135 |
-| last720d | 2024-12-29 | 10 | 84 | 0 | 12 | 3 | 223 |
+| 30d | 2026-11-20 | 2 | 6 | 0 | 1 | 0 | 12 |
+| last60d | 2026-10-21 | 2 | 10 | 0 | 1 | 0 | 17 |
+| 90d | 2026-09-21 | 2 | 14 | 0 | 1 | 0 | 27 |
+| last180d | 2026-06-23 | 2 | 38 | 0 | 1 | 0 | 58 |
+| 360d | 2025-12-25 | 5 | 78 | 0 | 4 | 1 | 140 |
+| last720d | 2024-12-30 | 10 | 85 | 0 | 13 | 2 | 229 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for pumas lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:17:50Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T06:07:39Z._
