@@ -47,12 +47,12 @@ Total: **14,858** lines of code across **78** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 4 | 11 | 0 | 1 | 0 | 27 |
-| last60d | 2026-10-24 | 4 | 15 | 0 | 1 | 0 | 32 |
-| 90d | 2026-09-24 | 4 | 19 | 0 | 1 | 0 | 42 |
-| last180d | 2026-06-26 | 4 | 41 | 0 | 1 | 0 | 73 |
-| 360d | 2025-12-28 | 7 | 83 | 0 | 4 | 1 | 155 |
-| last720d | 2025-01-02 | 12 | 90 | 0 | 13 | 2 | 249 |
+| 30d | 2026-11-24 | 4 | 11 | 0 | 1 | 0 | 27 |
+| last60d | 2026-10-25 | 4 | 15 | 0 | 1 | 0 | 32 |
+| 90d | 2026-09-25 | 4 | 19 | 0 | 1 | 0 | 42 |
+| last180d | 2026-06-27 | 4 | 41 | 0 | 1 | 0 | 73 |
+| 360d | 2025-12-29 | 7 | 83 | 0 | 4 | 1 | 155 |
+| last720d | 2025-01-03 | 12 | 90 | 0 | 13 | 2 | 249 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for pumas lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T07:09:02Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T07:13:58Z._
